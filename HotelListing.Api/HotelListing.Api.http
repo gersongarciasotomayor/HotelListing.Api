@@ -1,0 +1,38 @@
+@HotelListing.Api_HostAddress = http://localhost:5142
+
+GET {{HotelListing.Api_HostAddress}}/Api/hotels/
+Accept: application/json
+
+###
+GET {{HotelListing.Api_HostAddress}}/api/hotels/2
+
+###
+
+
+POST {{HotelListing.Api_HostAddress}}/api/hotels
+Content-Type: application/json
+
+{
+  "id": 3,
+  "name": "hidsegiu St",
+  "address": "789 Beach Rd",
+  "rating": 5.0
+}
+
+###
+
+@id=3
+PUT {{HotelListing.Api_HostAddress}}/api/hotels/{{id}}
+Content-Type: application/json
+
+{
+    "name": "hidsegiu St",
+    "address": "789 Beach Rd",
+    "rating": 5
+}
+
+###
+
+DELETE {{HotelListing.Api_HostAddress}}/api/hotels/{{id}}
+
+###
